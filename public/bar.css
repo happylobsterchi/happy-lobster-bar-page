@@ -99,6 +99,7 @@ button { font: inherit; }
 .dirA .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; }
 .dirA .stat .num { font-family: var(--font-display); font-size: 56px; line-height: 1; color: var(--hl-coral); letter-spacing: .01em; display: inline-flex; align-items: baseline; gap: 10px; }
 .dirA .stat .num .unit { font-family: var(--font-ui); font-size: 18px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--hl-coral); opacity: .75; }
+.dirA .stat .num.num-text { display: block; font-size: 26px; line-height: 1.08; text-transform: uppercase; letter-spacing: .04em; }
 .dirA .stat .label { font-family: var(--font-display); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: rgba(245,240,220,.72); margin-top: 10px; }
 
 /* How it works */
@@ -302,6 +303,7 @@ button { font: inherit; }
   .dirA .stats-grid { grid-template-columns: repeat(3, auto) !important; gap: 0 32px !important; justify-content: center; }
   .dirA .stat .num { font-size: 40px; }
   .dirA .stat .num .unit { font-size: 13px; }
+  .dirA .stat .num.num-text { font-size: 18px; }
   .dirA .stat .label { font-size: 10px; letter-spacing: .14em; margin-top: 6px; }
 
   /* ---------- HOW IT WORKS ---------- */
@@ -348,5 +350,6 @@ button { font: inherit; }
   .dirA .hero-word { font-size: clamp(44px, 14vw, 64px); }
   .dirA .hero-script { font-size: clamp(50px, 15vw, 78px); right: -0.1em; }
   .dirA .stat .num { font-size: 34px; }
+  .dirA .stat .num.num-text { font-size: 15px; }
   .dirA .stats-grid { gap: 0 20px !important; }
 }
